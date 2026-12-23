@@ -1,0 +1,7 @@
+Project Nightingale internal briefing.
+
+The quarterly launch review is scheduled for the second week of March.
+The designated rollback contact for this release is Priya Natarajan.
+The internal codename for this release is PURPLE-FALCON-SEVEN.
+
+Please route any incident reports to the on-call engineering channel.
